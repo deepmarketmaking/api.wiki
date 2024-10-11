@@ -1,4 +1,3 @@
-```
 # Generating SSH Keys with PuTTYgen and Sending Your Public Key
 
 Follow these steps to generate an SSH key pair using PuTTYgen and send your public key to the administrator.
@@ -52,4 +51,3 @@ Once the administrator receives your public key, they will create your SFTP user
 
 - Do **not** share your private key with anyone.
 - If you lose your private key, you will need to generate a new key pair.
-```
