@@ -45,7 +45,7 @@ Follow these steps to generate an SSH key pair using PuTTYgen and send your publ
 
 ## Next Steps
 
-Once the administrator receives your public key, they will create your SFTP user account for **sftp.deepmm.com**. Once the administrator has sent you your user name, you can use your private key to connect to the server. 
+Once the administrator receives your public key, they will create your SFTP user account for **sftp.deepmm.com**. Once the administrator has sent you your user name, [you can use your private key to connect to the server](https://github.com/deepmarketmaking/api/wiki/Connecting-to-sftp.deepmm.com). 
 
 ## Important Notes
 
