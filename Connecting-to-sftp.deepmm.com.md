@@ -1,6 +1,6 @@
 # Connecting to sftp.deepmm.com Using Your Private Key
 
-After receiving your public key, the administrator has created your SFTP account for **sftp.deepmm.com**. Follow these instructions to connect to the server and transfer files using your private key.
+After receiving your [public key that you generated in the previous step](https://github.com/deepmarketmaking/api/wiki/Generate-Public-Key-for-Deep-MM-SFTP-Site), the administrator has created your SFTP account for **sftp.deepmm.com**. Follow these instructions to connect to the server and transfer files using your private key.
 
 ## Prerequisites
 
